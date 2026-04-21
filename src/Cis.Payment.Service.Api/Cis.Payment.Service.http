@@ -1,0 +1,6 @@
+@Cis.Payment.Service_HostAddress = http://localhost:5187
+
+GET {{Cis.Payment.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
